@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "last_reviewed": "2026-11-29",
+  "policy": "No factual legal, visa, cost, property, healthcare or service claim may be published without a named source, jurisdiction, review date and owner.",
+  "sources": [
+    {
+      "id": "thai-evisa",
+      "title": "Official Thai e-Visa portal",
+      "url": "https://www.thaievisa.go.th/",
+      "publisher": "Ministry of Foreign Affairs, Kingdom of Thailand",
+      "category": "immigration",
+      "jurisdiction": "Thailand",
+      "status": "official-primary",
+      "reviewed_at": "2026-11-29",
+      "notes": "Use for official visa category and application information. Do not interpret eligibility or guarantee approval."
+    },
+    {
+      "id": "thai-visa-exemption-changes-2026",
+      "title": "Revision of Thailand's Visa Exemption and Visa on Arrival Schemes",
+      "url": "https://thailand.prd.go.th/en/content/category/detail/id/48/iid/538547-",
+      "publisher": "Thailand Government Public Relations Department",
+      "category": "immigration",
+      "jurisdiction": "Thailand",
+      "status": "official-government",
+      "reviewed_at": "2026-11-29",
+      "notes": "Time-sensitive 2026 notice. Recheck current official rules and nationality-specific details before publication."
+    },
+    {
+      "id": "thai-embassy-london-ireland-uk",
+      "title": "Thai E-Visa Information",
+      "url": "https://london.thaiembassy.org/en/page/visa-general-information",
+      "publisher": "Royal Thai Embassy, London",
+      "category": "immigration",
+      "jurisdiction": "UK and Ireland residents",
+      "status": "official-embassy",
+      "reviewed_at": "2026-11-29",
+      "notes": "Embassy information notes service for residents of UK, Ireland and British Overseas Territories; verify current application channel and processing times."
+    },
+    {
+      "id": "dpc-electronic-marketing",
+      "title": "Is consent explicitly required for all cases of electronic direct marketing?",
+      "url": "https://www.dataprotection.ie/en/faqs/direct-marketing/consent-explicitly-required-all-cases-electronic-direct-marketing",
+      "publisher": "Data Protection Commission Ireland",
+      "category": "privacy-marketing",
+      "jurisdiction": "Ireland",
+      "status": "official-regulator",
+      "reviewed_at": "2026-11-29",
+      "notes": "Use when designing email and electronic marketing consent. Check applicability for the intended audience and channels."
+    },
+    {
+      "id": "ccpc-digital-content",
+      "title": "Buying digital content and services",
+      "url": "https://www.ccpc.ie/consumer-advice/consumer-rights/buying-services/buying-digital-content-and-services/",
+      "publisher": "Competition and Consumer Protection Commission",
+      "category": "consumer-rights",
+      "jurisdiction": "Ireland",
+      "status": "official-regulator",
+      "reviewed_at": "2026-11-29",
+      "notes": "Review before selling digital guides or paid planning services to Irish consumers."
+    },
+    {
+      "id": "iaa-travel-trade",
+      "title": "Travel trade business licensing",
+      "url": "https://www.iaa.ie/travel-trade/business",
+      "publisher": "Irish Aviation Authority",
+      "category": "travel-licensing",
+      "jurisdiction": "Ireland",
+      "status": "official-regulator",
+      "reviewed_at": "2026-11-29",
+      "notes": "Review before any activity that may constitute a travel agent or tour operator."
+    }
+  ]
+}
